@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container" role="alert" aria-live="polite"></div>
+    
+    <div class="container">
+        <nav id="navigation" class="nav-menu">
+            <a href="#products" class="nav-item active" data-page="products" aria-label="Products page">Products</a>
+            <a href="#product-details" class="nav-item" data-page="product-details" aria-label="Product details page">Product Details</a>
+            <a href="#shopping-cart" class="nav-item" data-page="shopping-cart" aria-label="Shopping cart">
+                Shopping Cart
+                <span class="cart-badge" id="cart-badge" aria-label="Items in cart"></span>
+            </a>
+            <a href="#checkout" class="nav-item" data-page="checkout" aria-label="Checkout page">Checkout</a>
+        </nav>
+
+        <main id="main-content">
+            <!-- Products Page -->
+            <section id="products" class="page active">
+                <h1>Products</h1>
+                <div id="products-list" class="products-grid"></div>
+            </section>
+
+            <!-- Product Details Page -->
+            <section id="product-details" class="page">
+                <h1>Product Details</h1>
+                <div id="product-detail-content"></div>
+                <button id="back-to-products" class="button">Back to Products</button>
+            </section>
+
+            <!-- Shopping Cart Page -->
+            <section id="shopping-cart" class="page">
+                <h1>Shopping Cart</h1>
+                <div id="cart-items"></div>
+                <div class="cart-actions">
+                    <button id="clear-cart" class="button button-secondary" aria-label="Clear shopping cart">Clear Cart</button>
+                    <button id="go-to-checkout" class="button" aria-label="Proceed to checkout">Go to Checkout</button>
+                </div>
+            </section>
+
+            <!-- Checkout Page -->
+            <section id="checkout" class="page">
+                <h1>Checkout</h1>
+                <div id="order-summary"></div>
+                <div id="total-amount"></div>
+                <button id="process-order" class="button">Process Order</button>
+            </section>
+
+            <!-- Order Confirmation Page -->
+            <section id="order-confirmation" class="page">
+                <div class="confirmation-content">
+                    <div class="confirmation-icon">✅</div>
+                    <h1>Thank You for Your Order!</h1>
+                    <div id="confirmation-details"></div>
+                    <button class="button" onclick="navigateToPage('products')">Continue Shopping</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

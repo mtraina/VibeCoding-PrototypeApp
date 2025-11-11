@@ -1,0 +1,13 @@
+Navigation Bar (Expanded)
+-------------------------
+[Products]
+[Product Details]
+[Shopping Cart]
+[Checkout]
+
+Navigation Bar (Collapsed, <300px width)
+----------------------------------------
+P   (Products)
+PD  (Product Details)
+SC  (Shopping Cart)
+CO  (Checkout)

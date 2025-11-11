@@ -1,0 +1,12 @@
+ProductDetails Page
+==================
+
++-----------------------------+
+| Product Details             |
++-----------------------------+
+| 🍎 Apple                    |
+| Crisp and sweet             |
+| $1.00/item                  |
+| [Qty] [Add to Cart]         |
+| [Back to Products]          |
++-----------------------------+
